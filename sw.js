@@ -1,4 +1,4 @@
-const VERSION = 'groceries-v5';
+const VERSION = 'groceries-v6';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-180.png', './vendor/supabase.min.js'];
 
 self.addEventListener('install', (e) => {
